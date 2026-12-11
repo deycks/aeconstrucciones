@@ -1,0 +1,4 @@
+Coloca aquí las fotos de obras terminadas.
+Los nombres deben coincidir con los de src/data/proyectos.json (sección "galeria"):
+proyecto-01.jpg, proyecto-02.jpg, ... Formato recomendado: JPG horizontal, 1600 px de ancho, menos de 400 KB.
+Mientras una foto no exista, el sitio muestra un recuadro marcado como pendiente.

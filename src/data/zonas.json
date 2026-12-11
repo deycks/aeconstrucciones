@@ -1,0 +1,184 @@
+[
+  {
+    "slug": "azcapotzalco",
+    "nombre": "Azcapotzalco",
+    "tipo": "alcaldía de CDMX",
+    "gancho": "Naves con décadas de uso que necesitan piso, muros y pintura nuevos sin parar la operación.",
+    "intro": "Azcapotzalco concentra una de las zonas industriales más antiguas de la Ciudad de México. Muchas naves tienen pisos de concreto muy gastados, muros con salitre y techumbres que han envejecido, y siguen operando todos los días.",
+    "perfil": "Atendemos bodegas y naves de distintas épocas, donde la prioridad es renovar sin detener la actividad: se interviene por secciones, se coordinan horarios con el personal de almacén y se mantienen libres los accesos de carga.",
+    "retos": [
+      "Calles y accesos de maniobra limitados para camiones de materiales",
+      "Pisos desgastados por años de montacargas",
+      "Salitre y humedad en muros perimetrales"
+    ],
+    "corredores": ["Colonia Industrial Vallejo", "Clavería", "Ferrería", "Av. de las Granjas"]
+  },
+  {
+    "slug": "vallejo",
+    "nombre": "Vallejo",
+    "tipo": "zona industrial del norte de CDMX",
+    "gancho": "Bodegas de renta que cambian de inquilino y necesitan quedar listas en poco tiempo.",
+    "intro": "La zona de Vallejo mezcla naves industriales, bodegas de distribución y espacios de renta. Es común que una nave cambie de inquilino y deba entregarse o adecuarse en un plazo corto.",
+    "perfil": "Aquí trabajamos mucho en adecuaciones por cambio de inquilino: pintura general, reparación de piso, oficinas en tablaroca y señalización, con un programa de obra pensado para cumplir la fecha de entrega.",
+    "retos": [
+      "Plazos de entrega ajustados entre un inquilino y otro",
+      "Coordinar varios oficios en una misma nave sin estorbarse",
+      "Acceso de transporte pesado en horarios restringidos"
+    ],
+    "corredores": ["Industrial Vallejo", "Nueva Vallejo", "Calzada Vallejo"]
+  },
+  {
+    "slug": "gustavo-a-madero",
+    "nombre": "Gustavo A. Madero",
+    "tipo": "alcaldía de CDMX",
+    "gancho": "Bodegas y locales comerciales al norte de la ciudad, de pequeña a mediana escala.",
+    "intro": "En Gustavo A. Madero conviven naves industriales, bodegas de mediana escala y locales comerciales con almacén. Los proyectos van desde una pintura general hasta una remodelación completa.",
+    "perfil": "Para bodegas más pequeñas ofrecemos paquetes cerrados con alcance y precio definidos, y para naves de mayor tamaño hacemos visita técnica y cotización a la medida.",
+    "retos": [
+      "Inmuebles de distintas épocas y calidades de construcción",
+      "Presupuestos acotados en bodegas pequeñas",
+      "Humedad en azoteas y muros"
+    ],
+    "corredores": ["Zona de Vallejo en GAM", "Av. Insurgentes Norte", "Av. Ticomán", "Zona de Cuautepec"]
+  },
+  {
+    "slug": "iztapalapa",
+    "nombre": "Iztapalapa",
+    "tipo": "alcaldía de CDMX",
+    "gancho": "Bodegas de distribución y almacenes ligados al comercio mayorista del oriente.",
+    "intro": "Iztapalapa tiene mucha actividad de distribución y comercio mayorista, con bodegas que trabajan casi sin pausa. Un piso en mal estado o un muro dañado se traducen en pérdidas de tiempo y de producto.",
+    "perfil": "Planeamos la obra alrededor de tu horario de recepción y despacho. Trabajamos pisos, pintura y tablaroca para áreas de almacenaje y oficina, con entregas por etapas.",
+    "retos": [
+      "Bodegas con operación casi continua",
+      "Tráfico intenso para el ingreso de materiales",
+      "Piso expuesto a lavado frecuente y tránsito constante"
+    ],
+    "corredores": ["Zona de la Central de Abasto", "Calzada Ignacio Zaragoza", "Ermita Iztapalapa"]
+  },
+  {
+    "slug": "iztacalco",
+    "nombre": "Iztacalco",
+    "tipo": "alcaldía de CDMX",
+    "gancho": "Naves y talleres cerca de las vías rápidas del oriente de la ciudad.",
+    "intro": "Iztacalco tiene una zona de industria ligera, talleres y bodegas bien conectada con las vías rápidas del oriente. Muchos inmuebles son de tamaño mediano.",
+    "perfil": "Para naves medianas combinamos albañilería, piso y pintura en un solo programa. Para locales y talleres más pequeños, ofrecemos los paquetes cerrados.",
+    "retos": [
+      "Naves medianas con estructuras y muros antiguos",
+      "Necesidad de acabados resistentes a limpieza frecuente",
+      "Obra en inmuebles rodeados de zona habitacional"
+    ],
+    "corredores": ["Granjas México", "Agrícola Pantitlán", "Viaducto Río de la Piedad"]
+  },
+  {
+    "slug": "venustiano-carranza",
+    "nombre": "Venustiano Carranza",
+    "tipo": "alcaldía de CDMX",
+    "gancho": "Bodegas y almacenes cerca del aeropuerto y de los grandes centros de abasto.",
+    "intro": "En Venustiano Carranza encontramos bodegas ligadas al comercio y a la logística, con una ubicación muy accesible para entradas y salidas de mercancía.",
+    "perfil": "Atendemos adecuaciones de bodega para almacenaje y distribución: pisos, división de áreas con tablaroca y pintura, con coordinación de horarios de carga y descarga.",
+    "retos": [
+      "Restricciones de horario para vehículos pesados",
+      "Muros con salitre por antigüedad",
+      "Adecuaciones para nuevos esquemas de almacenaje"
+    ],
+    "corredores": ["Moctezuma", "Zona del aeropuerto", "Av. Río Consulado"]
+  },
+  {
+    "slug": "tlalnepantla",
+    "nombre": "Tlalnepantla de Baz",
+    "tipo": "municipio del Estado de México",
+    "gancho": "Naves en uno de los corredores industriales más importantes del Valle de México.",
+    "intro": "Tlalnepantla es uno de los municipios con más actividad industrial del área metropolitana, con naves grandes de manufactura y almacenaje.",
+    "perfil": "Aquí encajan los proyectos de mayor escala: remodelación integral por etapas, pisos epóxicos de gran superficie y adecuación de áreas con tablaroca, con un responsable de obra en sitio.",
+    "retos": [
+      "Superficies grandes que exigen programa y logística de obra",
+      "Operación industrial que no puede detenerse por completo",
+      "Cumplimiento de reglas internas de seguridad de cada planta"
+    ],
+    "corredores": ["Corredor Vallejo–Tlalnepantla", "Av. Gustavo Baz", "San Pablo Xalpa"]
+  },
+  {
+    "slug": "cuautitlan-izcalli",
+    "nombre": "Cuautitlán Izcalli",
+    "tipo": "municipio del Estado de México",
+    "gancho": "Parques industriales y naves logísticas junto a la autopista México–Querétaro.",
+    "intro": "Cuautitlán Izcalli cuenta con parques industriales y naves logísticas de buen tamaño, bien ubicadas sobre el corredor hacia el norte del país.",
+    "perfil": "Trabajamos con naves modernas que requieren mantenimiento de pisos, repintado, división de áreas y obra civil menor, con alcance y calendario claros desde la cotización.",
+    "retos": [
+      "Naves de gran superficie y alturas importantes",
+      "Requisitos de cada parque para ingreso de contratistas",
+      "Pisos con alto tránsito de montacargas"
+    ],
+    "corredores": ["Autopista México–Querétaro", "Zona industrial Cuamatla"]
+  },
+  {
+    "slug": "naucalpan",
+    "nombre": "Naucalpan de Juárez",
+    "tipo": "municipio del Estado de México",
+    "gancho": "Naves industriales y bodegas en el poniente del área metropolitana.",
+    "intro": "Naucalpan reúne zonas industriales con naves de distintas dimensiones y bodegas comerciales, en un municipio de topografía variada y accesos que requieren planeación.",
+    "perfil": "Planeamos el acceso de materiales y equipo considerando pendientes y calles estrechas, y coordinamos la obra por áreas para que el personal siga trabajando.",
+    "retos": [
+      "Accesos con pendiente y maniobras complicadas",
+      "Naves con distintas etapas de construcción",
+      "Humedad y filtraciones en techos y muros"
+    ],
+    "corredores": ["Zona Alce Blanco", "Periférico Norte", "San Bartolo Naucalpan"]
+  },
+  {
+    "slug": "ecatepec",
+    "nombre": "Ecatepec de Morelos",
+    "tipo": "municipio del Estado de México",
+    "gancho": "Bodegas y plantas en uno de los municipios más grandes del país.",
+    "intro": "Ecatepec tiene una zona industrial amplia y muchas bodegas de distribución que atienden al norte y oriente del Valle de México.",
+    "perfil": "Combinamos obra civil, pisos y pintura en bodegas de mediana y gran escala, y ofrecemos paquetes cerrados para bodegas y talleres pequeños.",
+    "retos": [
+      "Distancias y tráfico para el traslado de personal y material",
+      "Pisos y muros con deterioro por uso intensivo",
+      "Variedad de tamaños de inmueble"
+    ],
+    "corredores": ["Vía Morelos", "Xalostoc", "Av. Central"]
+  },
+  {
+    "slug": "tultitlan",
+    "nombre": "Tultitlán",
+    "tipo": "municipio del Estado de México",
+    "gancho": "Naves de manufactura y logística en la zona industrial de Lechería.",
+    "intro": "Tultitlán es un municipio con presencia industrial importante, con naves en la zona de Lechería y alrededor de las vías que conectan con el norte.",
+    "perfil": "Atendemos naves en operación que necesitan renovar pisos, divisiones y acabados con un programa por etapas, de modo que los turnos de producción o despacho continúen.",
+    "retos": [
+      "Naves en producción continua o por turnos",
+      "Accesos de carga compartidos con tráfico de la zona",
+      "Necesidad de pisos fáciles de limpiar"
+    ],
+    "corredores": ["Lechería", "Fuentes del Valle", "Vía José López Portillo"]
+  },
+  {
+    "slug": "tultepec",
+    "nombre": "Tultepec",
+    "tipo": "municipio del Estado de México",
+    "gancho": "Bodegas y talleres de mediana y pequeña escala al norte del Valle de México.",
+    "intro": "Tultepec tiene bodegas, talleres y naves de tamaño pequeño y mediano, muy cercanas a los corredores industriales de Tultitlán y Cuautitlán.",
+    "perfil": "Aquí aplican bien los paquetes cerrados para bodegas pequeñas, y cotizamos a la medida cuando el proyecto crece en superficie o en número de oficios.",
+    "retos": [
+      "Inmuebles pequeños con presupuestos definidos",
+      "Acceso limitado para camiones grandes",
+      "Obras que se hacen por etapas según el flujo de caja"
+    ],
+    "corredores": ["Cabecera municipal", "Vía José López Portillo"]
+  },
+  {
+    "slug": "teoloyucan",
+    "nombre": "Teoloyucan",
+    "tipo": "municipio del Estado de México",
+    "gancho": "Naves y bodegas nuevas en una zona de crecimiento logístico.",
+    "intro": "Teoloyucan está en el límite norte del área metropolitana, una zona donde crece la oferta de bodegas y naves por su cercanía con la autopista México–Querétaro.",
+    "perfil": "Trabajamos adecuaciones en bodegas de reciente construcción: pisos, tablaroca para oficinas, pintura y obra civil complementaria, con visitas técnicas coordinadas con anticipación.",
+    "retos": [
+      "Distancia que requiere programar visitas y entregas de material",
+      "Naves nuevas que requieren adecuarse al giro del inquilino",
+      "Terrenos y accesos aún en desarrollo"
+    ],
+    "corredores": ["Cercanía con la autopista México–Querétaro", "Zona norte del Valle de México"]
+  }
+]

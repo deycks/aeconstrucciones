@@ -1,0 +1,48 @@
+{
+  "casos": [
+    {
+      "id": "caso-1",
+      "titulo": "[PENDIENTE: nombre del proyecto 1]",
+      "tipo": "[PENDIENTE: tipo de inmueble y superficie]",
+      "zona": "[PENDIENTE: zona]",
+      "situacion": "[PENDIENTE: situación inicial de la nave o bodega]",
+      "accion": "[PENDIENTE: qué se hizo]",
+      "tiempo": "[PENDIENTE: tiempo de obra]",
+      "resultado": "[PENDIENTE: resultado para el cliente]",
+      "cita": "[PENDIENTE: cita textual del cliente, con su autorización]",
+      "autor": "[PENDIENTE: nombre y puesto del cliente]"
+    },
+    {
+      "id": "caso-2",
+      "titulo": "[PENDIENTE: nombre del proyecto 2]",
+      "tipo": "[PENDIENTE: tipo de inmueble y superficie]",
+      "zona": "[PENDIENTE: zona]",
+      "situacion": "[PENDIENTE: situación inicial de la nave o bodega]",
+      "accion": "[PENDIENTE: qué se hizo]",
+      "tiempo": "[PENDIENTE: tiempo de obra]",
+      "resultado": "[PENDIENTE: resultado para el cliente]",
+      "cita": "[PENDIENTE: cita textual del cliente, con su autorización]",
+      "autor": "[PENDIENTE: nombre y puesto del cliente]"
+    },
+    {
+      "id": "caso-3",
+      "titulo": "[PENDIENTE: nombre del proyecto 3]",
+      "tipo": "[PENDIENTE: tipo de inmueble y superficie]",
+      "zona": "[PENDIENTE: zona]",
+      "situacion": "[PENDIENTE: situación inicial de la nave o bodega]",
+      "accion": "[PENDIENTE: qué se hizo]",
+      "tiempo": "[PENDIENTE: tiempo de obra]",
+      "resultado": "[PENDIENTE: resultado para el cliente]",
+      "cita": "[PENDIENTE: cita textual del cliente, con su autorización]",
+      "autor": "[PENDIENTE: nombre y puesto del cliente]"
+    }
+  ],
+  "galeria": [
+    { "archivo": "proyecto-01.jpg", "titulo": "Obra terminada 1", "servicio": "Pisos epóxicos", "alt": "[PENDIENTE: describir la foto]" },
+    { "archivo": "proyecto-02.jpg", "titulo": "Obra terminada 2", "servicio": "Pintura", "alt": "[PENDIENTE: describir la foto]" },
+    { "archivo": "proyecto-03.jpg", "titulo": "Obra terminada 3", "servicio": "Tablaroca", "alt": "[PENDIENTE: describir la foto]" },
+    { "archivo": "proyecto-04.jpg", "titulo": "Obra terminada 4", "servicio": "Remodelación integral", "alt": "[PENDIENTE: describir la foto]" },
+    { "archivo": "proyecto-05.jpg", "titulo": "Obra terminada 5", "servicio": "Albañilería", "alt": "[PENDIENTE: describir la foto]" },
+    { "archivo": "proyecto-06.jpg", "titulo": "Obra terminada 6", "servicio": "Pisos epóxicos", "alt": "[PENDIENTE: describir la foto]" }
+  ]
+}

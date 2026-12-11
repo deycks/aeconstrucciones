@@ -1,0 +1,127 @@
+[
+  {
+    "slug": "pisos-epoxicos",
+    "nombre": "Pisos epóxicos industriales",
+    "corto": "Pisos epóxicos",
+    "resumen": "Recubrimientos epóxicos para piso de bodega y nave: resistentes al tráfico de montacargas, fáciles de limpiar y con acabado uniforme.",
+    "descripcion": "Un piso de concreto desgastado genera polvo, daña la mercancía y complica la limpieza. Preparamos la superficie, reparamos juntas y fisuras y aplicamos el sistema epóxico que corresponde al uso real de tu nave: tránsito de montacargas, carga puntual en racks, lavado o áreas de producción.",
+    "incluye": [
+      "Diagnóstico del piso existente y selección del sistema según el uso",
+      "Preparación mecánica de la superficie (desbaste o granallado)",
+      "Reparación de fisuras, juntas y desniveles menores",
+      "Aplicación por etapas para no detener toda la operación",
+      "Demarcación de pasillos, andenes y zonas de seguridad"
+    ],
+    "aplicaciones": ["Bodegas de almacenaje", "Centros de distribución", "Áreas de producción ligera", "Andenes y zonas de carga"],
+    "faq": [
+      {
+        "p": "¿Se puede trabajar sin detener la bodega?",
+        "r": "En la mayoría de los casos sí. Se planea por secciones y turnos para que siempre quede un área operativa. Lo definimos en la visita técnica."
+      },
+      {
+        "p": "¿Cuánto tarda el piso en estar listo para tráfico pesado?",
+        "r": "Depende del sistema y de las condiciones del sitio. En la cotización se te indica el tiempo de curado antes de liberar tráfico ligero y pesado."
+      }
+    ]
+  },
+  {
+    "slug": "tablaroca",
+    "nombre": "Tablaroca (drywall) en bodegas y naves",
+    "corto": "Tablaroca",
+    "resumen": "Muros divisorios, oficinas internas y plafones en tablaroca, instalados rápido y con poca obra húmeda.",
+    "descripcion": "Dentro de una nave, la tablaroca permite crear oficinas, sanitarios, cuartos de control o separaciones de áreas en mucho menos tiempo que la obra tradicional y con menos polvo. Entregamos muros terminados y listos para pintura.",
+    "incluye": [
+      "Trazo y distribución de áreas según tu operación",
+      "Estructura metálica y placas, con refuerzos donde se requiere",
+      "Plafones y cancelería interior",
+      "Instalación de puertas y registros",
+      "Acabado de juntas listo para pintar"
+    ],
+    "aplicaciones": ["Oficinas dentro de nave", "Divisiones de áreas", "Plafones", "Cuartos técnicos y de control"],
+    "faq": [
+      {
+        "p": "¿Se puede usar tablaroca en zonas con humedad?",
+        "r": "Sí, con placa y materiales adecuados para áreas húmedas. Se define según el uso del espacio."
+      },
+      {
+        "p": "¿Entregan los muros pintados?",
+        "r": "Podemos entregarlos terminados y pintados si lo incluyes en el alcance, ya que también ofrecemos pintura."
+      }
+    ]
+  },
+  {
+    "slug": "pintura",
+    "nombre": "Pintura industrial",
+    "corto": "Pintura",
+    "resumen": "Pintura de muros, estructura, herrería y fachadas de naves, con sistemas adecuados para uso industrial.",
+    "descripcion": "La pintura protege la estructura, ordena visualmente la operación y mejora la imagen de la nave. Preparamos las superficies, resolvemos salitre y desprendimientos y aplicamos el sistema adecuado para cada elemento: muros, estructura metálica, herrería y fachada.",
+    "incluye": [
+      "Revisión y preparación de superficies",
+      "Tratamiento de salitre, humedad y pintura desprendida",
+      "Pintura de muros, estructura y herrería",
+      "Trabajos en altura con el equipo necesario",
+      "Señalización y demarcación"
+    ],
+    "aplicaciones": ["Muros interiores y exteriores", "Estructura metálica", "Fachadas de nave", "Entrega de nave al término de renta"],
+    "faq": [
+      {
+        "p": "¿Pintan por secciones para no parar la operación?",
+        "r": "Sí. Se programa por áreas y horarios acordados contigo."
+      },
+      {
+        "p": "¿Trabajan en altura?",
+        "r": "Sí. Se confirma el equipo y las medidas de seguridad durante la visita técnica."
+      }
+    ]
+  },
+  {
+    "slug": "albanileria",
+    "nombre": "Albañilería y obra civil",
+    "corto": "Albañilería",
+    "resumen": "Reparaciones y obra civil en bodegas: muros, firmes, rampas, bardas, registros y adecuaciones.",
+    "descripcion": "Resolvemos la obra civil que una nave necesita antes o durante una remodelación: levantar o demoler muros, firmes y rampas, reparar bardas, registros y drenajes, y corregir daños por humedad o desgaste.",
+    "incluye": [
+      "Demolición y retiro de escombro",
+      "Muros, castillos, dalas y bardas",
+      "Firmes, rampas y reparación de concreto",
+      "Registros, canalizaciones y drenajes",
+      "Impermeabilización y resanes"
+    ],
+    "aplicaciones": ["Adecuaciones de nave", "Rampas y andenes", "Reparación de bardas", "Preparación previa a pisos y pintura"],
+    "faq": [
+      {
+        "p": "¿Pueden coordinar la albañilería con el piso y la pintura?",
+        "r": "Sí. Hacerlo con un solo contratista evita tiempos muertos entre oficios."
+      },
+      {
+        "p": "¿Se encargan del retiro de escombro?",
+        "r": "Sí, se incluye en el alcance que se te presenta en la cotización."
+      }
+    ]
+  },
+  {
+    "slug": "remodelacion-integral",
+    "nombre": "Remodelación integral de bodegas y naves",
+    "corto": "Remodelación integral",
+    "resumen": "Un solo responsable para coordinar obra civil, pisos, tablaroca y pintura con un programa de obra claro.",
+    "descripcion": "Cuando la nave necesita varios trabajos a la vez, lo más costoso es la mala coordinación. Asumimos el proyecto completo: programa de obra por etapas, un responsable en sitio y reportes de avance, para que tu operación afecte lo menos posible.",
+    "incluye": [
+      "Visita técnica y levantamiento",
+      "Alcance y programa de obra por etapas",
+      "Coordinación de albañilería, pisos, tablaroca y pintura",
+      "Responsable de obra en sitio",
+      "Reporte de avance y entrega con revisión conjunta"
+    ],
+    "aplicaciones": ["Naves medianas y grandes", "Adecuación para nuevo inquilino", "Modernización de bodegas en operación", "Ampliaciones y reconfiguración de áreas"],
+    "faq": [
+      {
+        "p": "¿Cómo se maneja la obra si la bodega sigue operando?",
+        "r": "Se divide en etapas por zona y horario, de común acuerdo con tu equipo de operaciones."
+      },
+      {
+        "p": "¿Puedo pedir referencias de obras anteriores?",
+        "r": "Sí. Compartimos referencias verificables de clientes que autoricen contacto."
+      }
+    ]
+  }
+]

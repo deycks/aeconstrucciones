@@ -1,9 +1,7 @@
 import type { NextConfig } from "next";
 
+// Sitio 100% estático: todas las páginas se generan al compilar.
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {

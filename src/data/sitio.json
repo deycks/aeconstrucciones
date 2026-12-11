@@ -1,0 +1,12 @@
+{
+  "nombre": "A & E Construcciones",
+  "eslogan": "Remodelación de bodegas y naves industriales en CDMX y área metropolitana",
+  "url": "https://www.ejemplo.mx",
+  "whatsapp": "520000000000",
+  "telefono": "[PENDIENTE: teléfono]",
+  "correo": "[PENDIENTE: correo de contacto]",
+  "horario": "[PENDIENTE: horario de atención]",
+  "anosExperiencia": "[PENDIENTE: años de experiencia]",
+  "proyectosRealizados": "[PENDIENTE: número de proyectos]",
+  "colorMarca": "Los colores de marca se cambian en src/app/globals.css (variables --color-acento y --color-carbon)"
+}

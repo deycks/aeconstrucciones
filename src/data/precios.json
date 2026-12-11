@@ -1,0 +1,29 @@
+{
+  "aclaracion": "Los rangos son solo una referencia para que puedas planear. Cada proyecto se cotiza en sitio, después de una visita técnica, porque el precio depende de la superficie, el estado del inmueble, los accesos y los tiempos de obra.",
+  "rangos": [
+    {
+      "nombre": "Paquetes cerrados",
+      "para": "Bodegas pequeñas, locales y casas",
+      "rango": "Desde 60 mil hasta 300 mil pesos",
+      "detalle": "Alcance y superficie definidos de antemano, como piso epóxico de hasta 50 m² o pintura y tablaroca de bodega de hasta 100 m²."
+    },
+    {
+      "nombre": "Proyectos de nave o bodega",
+      "para": "Naves y bodegas medianas y grandes",
+      "rango": "Desde 300 mil hasta 2 millones de pesos o más",
+      "detalle": "Cotización a la medida con visita técnica, programa de obra por etapas y responsable en sitio."
+    }
+  ],
+  "paquetes": [
+    {
+      "nombre": "Piso epóxico de hasta 50 m²",
+      "incluye": ["Preparación de superficie", "Aplicación de sistema epóxico", "Limpieza al terminar"],
+      "precio": "[PENDIENTE: precio]"
+    },
+    {
+      "nombre": "Pintura y tablaroca de bodega de hasta 100 m²",
+      "incluye": ["Muros divisorios o plafón básico en tablaroca", "Pintura de muros", "Limpieza al terminar"],
+      "precio": "[PENDIENTE: precio]"
+    }
+  ]
+}
